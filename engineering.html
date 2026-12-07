@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Yoonseo Lee compares two Aspen Plus benzene designs: £23.21m lower annual cost, on-spec production in the optimised case and a negative 25-year NPV.">
+<title>Benzene process design | Yoonseo Lee</title>
+<link rel="stylesheet" href="portfolio.css"><link rel="stylesheet" href="engineering-case.css">
+</head><body class="eng">
+<a class="eng-skip" href="#work">Skip to the case study</a>
+<header><a href="index.html"><b>Yoonseo Lee</b> / Engineering portfolio</a><nav aria-label="Portfolio tracks"><a href="semiconductor.html">Semiconductor portfolio</a><a href="#business-case">Design economics</a></nav></header>
+<main id="work">
+<section class="eng-intro case-first" aria-labelledby="case-title">
+<div class="case-first-intro"><p class="eyebrow">Process design / University of Manchester</p>
+<h1 id="case-title">Redesigning a benzene process</h1>
+<p class="lead">Our team’s optimised Aspen Plus simulation produced 162 kmol/h of benzene at 99.9 mol% purity.</p></div>
+<section class="first-read" aria-labelledby="my-work"><h2 id="my-work">My contribution</h2>
+<ul><li>I helped test operating conditions in Aspen Plus.</li>
+<li>I compared equipment and utility needs for two flowsheets.</li>
+<li>I weighed the £23.21m annual saving against a negative net present value.</li></ul>
+<p class="first-read-role"><b>In a plant design review</b> I would test feedstock and product prices before recommending investment.</p></section>
+<div class="eng-actions case-first-links"><a class="button" href="Yoonseo_Lee_Engineering_Recruiter_Highlights.pdf">Read the 2-page highlights</a><a href="Yoonseo_Lee_Engineering_Process_Portfolio.pdf">Full process portfolio (8-page PDF)</a></div>
+</section>
+
+<section id="business-case" class="eng-decision" aria-labelledby="economic-heading">
+<p class="eyebrow">Aspen Plus / Team design estimates</p><h2 id="economic-heading">Did the savings justify investment?</h2>
+<p>The design met its production target. The remaining question was whether it could earn back the investment.</p>
+<div class="eng-charts">
+<figure class="econ-plot" id="annual-cost"><figcaption><strong>Total annual cost</strong><span>£ million per year</span></figcaption>
+<div class="econ-pair"><div><span>Base</span><b>£121.96m</b></div><i aria-hidden="true" style="--frac:87.114286%"></i></div>
+<div class="econ-pair"><div><span>Optimised</span><b>£98.75m</b></div><i class="opt" aria-hidden="true" style="--frac:70.535714%"></i></div>
+<div class="axis" aria-hidden="true"><span>£0</span><span>£140m/yr</span></div>
+<p><strong>19.03% lower.</strong> Changes to the reactor, separation train and heat recovery are included together.</p>
+</figure>
+<figure class="econ-plot neg" id="investment-value"><figcaption><strong>25-year net present value</strong><span>£ million, present value</span></figcaption>
+<div class="econ-pair"><div><span>Base</span><b>−£704.5m</b></div><i aria-hidden="true" style="--frac:88.0625%"></i></div>
+<div class="econ-pair"><div><span>Optimised</span><b>−£327.8m</b></div><i class="opt" aria-hidden="true" style="--frac:40.975%"></i></div>
+<div class="axis" aria-hidden="true"><span>−£800m</span><span>£0 (break-even)</span></div>
+<p><strong>£376.7m closer to break-even.</strong> Both designs have a negative NPV under the report’s price assumptions.</p>
+</figure>
+</div>
+<div class="eng-verdict"><strong>My recommendation</strong><p>Keep the lower-cost flowsheet as the starting design. Recheck hydrogen, toluene and benzene prices before recommending capital investment.</p></div>
+<p class="eng-source">Group 23, CHEN21112 Design &amp; Simulation, pp. 1 and 11–13. <a href="evidence/benzene_report_cases.csv">Review the two case records (CSV)</a>.</p>
+</section>
+
+<section class="card" id="design-map">
+<p class="eyebrow">Flowsheet changes</p><h2>From reactor conditions to heat recovery</h2>
+<p>Our team changed the reactor’s thermal configuration, removed the last distillation column and recovered heat between process streams. Select a step for its design trade-off.</p>
+<div class="flow-map" role="group" aria-label="Flowsheet stage">
+<button type="button" data-change="reactor" aria-controls="change-detail" aria-pressed="true">Reactor</button>
+<button type="button" data-change="separation" aria-controls="change-detail" aria-pressed="false">Separation</button>
+<button type="button" data-change="heat" aria-controls="change-detail" aria-pressed="false">Heat recovery</button>
+<button type="button" data-change="economics" aria-controls="change-detail" aria-pressed="false">Economics</button>
+</div><div id="change-detail" aria-live="polite"></div>
+<figure class="eng-flowsheet"><a href="evidence/aspen_base_flowsheet.jpg"><img width="619" height="286" src="evidence/aspen_base_flowsheet.jpg" alt="Preliminary Aspen Plus flowsheet showing the original reactor, separation columns and recycle streams."></a><figcaption>Base flowsheet before the team’s design changes. Group 23 report, Fig. 1.0, p. 2. <a href="evidence/aspen_base_flowsheet.jpg">Open the original figure</a>.</figcaption></figure>
+</section>
+
+<details id="case-details"><summary>Inspect the model assumptions and case records</summary>
+<p>We used Aspen Plus V12.1 with Peng–Robinson thermodynamics. Hydrogen production was outside the flowsheet boundary. Fixed capital fell from <b>£50.49m</b> to <b>£47.61m</b>; it is a one-time cost.</p>
+<div class="case-switcher" role="group" aria-label="Select a design case"><button id="base" type="button" aria-controls="design" aria-pressed="true">Base case</button><button id="optimised" type="button" aria-controls="design" aria-pressed="false">Optimised case</button></div>
+<div id="design" aria-live="polite"></div>
+</details>
+<section class="eng-more" id="monitoring"><p class="eyebrow">Individual project / Sensor data</p><h2>When would I hold back a process alarm?</h2>
+<p>In a separate study of measured nitrogen-injection data, I compared alarm rules on the same later frames. Using 512 labelled normal reference frames reduced mean false alarms from 50% to 13.56%. A stricter rule withheld 46.83% of labelled leak frames, so I kept its flag for human review.</p>
+<a href="semiconductor.html#measured">Inspect the alarm-policy comparison</a></section>
+</main>
+<footer><span>Yoonseo Lee · University of Manchester · BEng Chemical Engineering · Expected July 2027</span> <a href="mailto:Yoonseo.lee@student.manchester.ac.uk">Contact by email</a></footer>
+<script src="evidence-data.js"></script><script src="decision-explorer.js"></script>
+<script>const cases=window.REVIEW_EVIDENCE.benzene;function show(k){const c=cases[k];document.getElementById('design').innerHTML=`<p><b>${k==='base'?'Base':'Optimised'} case.</b> Total annual cost: £${c.cost.toFixed(2)}m/year. Fixed capital: £${c.capital.toFixed(2)}m. 25-year NPV: −£${Math.abs(c.npv).toFixed(1)}m.</p><p>${c.target}</p>`;for(const id of Object.keys(cases))document.getElementById(id).setAttribute('aria-pressed',String(id===k));}for(const id of Object.keys(cases))document.getElementById(id).onclick=()=>show(id);show('base');</script>
+<noscript><style>.flow-map,.case-switcher{display:none}</style></noscript>
+</body></html>

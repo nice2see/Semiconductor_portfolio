@@ -1,0 +1,27 @@
+{
+  "analysis": "Retrospective SNU pure-Ar projection prediction with an entire stage withheld",
+  "version": 1,
+  "design_date": "2026-11-19",
+  "status": "Analysis choices recorded locally before calculating these new nested comparisons. The acquisition and earlier stage-blocked tuning results were known.",
+  "condition": "One measured acquisition at 30 mTorr and 200 W",
+  "geometry": "Retained 31 x 31 grid, circular 450 mm mask, 50 degree span, 90 degree counterclockwise stage steps and inverse-square projection matrix",
+  "stages": [1, 2, 3, 4],
+  "sights_per_stage": 78,
+  "wavelengths_nm": [696.54, 706.72, 727.29, 738.40, 750.38, 763.51, 800.62, 801.48, 842.47],
+  "primary_wavelength_nm": 750.38,
+  "inputs": "Stored line areas for all nine lines, including fit-quality flags; no post-hoc line or stage exclusions, no per-stage gain correction or test normalization in prediction.",
+  "models": ["full_2d", "radial", "angle_mean"],
+  "models_defined": {
+    "full_2d": "Nonnegative intensity per active pixel, existing projection matrix and Laplacian penalty.",
+    "radial": "Same pixel-grid forward operator, loss and nonnegativity; all pixels in a ring share one coefficient. Sixteen nearest-radius bins, centres spaced one grid pitch apart.",
+    "angle_mean": "For each line and scan offset, take the unweighted mean of that offset in the three training stages. No map, parameter fitting or test-stage gain."
+  },
+  "outer": "Withhold each of four full stages (78 views); fit only on the other three (234). These are not independent runs.",
+  "alpha_grid": [0.000001, 0.00001, 0.0001, 0.001, 0.01, 0.1, 1, 10, 100],
+  "tuning": "For each outer fold and each map model, choose alpha on the three training stages only. Use three inner two-stage fits predicting the third stage, with the archived unconstrained tuning objective at 750.38 nm. Minimise the mean of the three raw stage RMSEs; choose the larger alpha for an exact tie. Use that alpha for all nine lines in the nonnegative outer training fit.",
+  "numerics": "Use the archived quadratic loss with the same Laplacian and 1e-9 pixel-space ridge. Fit operator scale and numerical signal scale from training rows only. Use a Cholesky solution when feasible and an equivalent bounded convex solve otherwise.",
+  "primary_metric": "Equal-stage mean of ||prediction - observation||2 / ||observation||2 at 750.38 nm. Lower is better; the held-out norm is only used to score predictions.",
+  "secondary_metric": "Equal-weight mean over the 36 stage/line errors, plus all 36 cells per model. Wavelengths and stages from one acquisition are not 36 independent trials.",
+  "interpretation": "Held-out projection error, not pixel error, independent plasma truth, Te/ne validation or a new operating condition. Do not choose a new production model or tune again from the reported results. Performance alone cannot identify asymmetry, stage gain or temporal drift.",
+  "release": "Only normalised aggregate errors, selected regularisation values and non-sensitive dimensions may be published. No measured spectra, line areas, projections, matrices or reconstructed measurement maps."
+}

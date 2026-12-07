@@ -1,0 +1,18 @@
+{
+ "study":"Synthetic Ar OES line-shape classifier", "version":1,
+ "timing":"Design recorded before running this classifier. Previously inspected archive, seeds and baselines. Development comparison, not a preregistered external validation.",
+ "primary_condition":"iid_1","primary_metric":"mild_recall with false_alarm shown alongside, no operating-point tuning",
+ "model":"gain_invariant_lr", "definition":"Take eight wavelength-wise means over 312 channels of log(observed / archived nominal projection). Subtract the across-wavelength mean per run. Subtract the eight training-nominal contrast means and divide by their population SDs (floor 1e-8); use log1p(z^2) as features. Fit L2 logistic regression, C=1, balanced class weights, lbfgs, 5000 iterations. Training input has original 1% iid channel noise. No fit on evaluation or stress conditions.",
+ "reason":"An absolute brightness change can be produced by optical gain as well as plasma density. Model targets spectral shape; uniform density changes can become invisible. Squared contrasts represent both signs of a shift.",
+ "labels":"All simulated temperature, uniform density and localized density shifts remain positives, including the deliberately unidentifiable family. No recipe pressure/power/gas variables as model inputs.",
+ "seeds":[20261010,20261011,20261012,20261013,20261014], "training":"40 generator parents; 3 nominal and 9 labelled shifts per parent (480 cases).",
+ "calibration":"Next 12 parents; 3 nominal siblings per parent (36 scores). rank=(1+#cal>=score)/37. Hard alarm if rank<=.05; same fixed budget per model, not necessarily the same measured FPR.",
+ "test":"Next 20 held parents from Maxwell/fixed response, 3 nominal and 18 shifts per parent (420 cases). Distinct parent sets, shared experimental anchor and reused historical seeds. No independent physical run.",
+ "conditions":[{"id":"iid_1","structure":"iid","sigma":0.01,"rho":0},{"id":"stage_1","structure":"stage_line","sigma":0.01,"rho":0.5},{"id":"iid_3","structure":"iid","sigma":0.03,"rho":0},{"id":"stage_3","structure":"stage_line","sigma":0.03,"rho":0.5}],
+ "baselines":["noise_means_pca","physics_margin_original","normal_only_pca","means_only_pca"],
+ "comparison":"Archived same-case predictions loaded for each comparator. Verify method using regenerated full-feature PCA+SVM margin or a stronger parity check; fail closed on mismatch in keys or calibration and held predictions.",
+ "metrics":["false_alarm","mild_recall","strong_recall","mild_temperature","mild_density","mild_localized_density","strong_temperature","strong_density","strong_localized_density"],
+ "aggregation":"Report n per seed, arithmetic mean, minimum and maximum over seeds; no pooled independence claim or inferential interval. Paired sibling rows share a parent.",
+ "control":"Multiplying every channel and wavelength in one run by the same positive scalar must leave the new score numerically unchanged. All models ingest OES only.",
+ "exclusions":"Do not use generalized EEDF, escape-path sensitivity or alternative noise structures for selection; they are outside this reduced comparison. No retuning to improve results. Do not infer that a measured shift is pressure, density or a real fault."
+}

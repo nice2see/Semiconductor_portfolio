@@ -1,0 +1,580 @@
+{
+  "selected": "isolation_forest",
+  "partition_counts": {
+    "train": {
+      "rows": 932,
+      "fails": 76,
+      "start": "2008-07-19 11:55:00",
+      "end": "2008-09-19 23:33:00"
+    },
+    "validation": {
+      "rows": 293,
+      "fails": 7,
+      "start": "2008-09-20 00:18:00",
+      "end": "2008-10-01 23:34:00"
+    },
+    "test": {
+      "rows": 342,
+      "fails": 21,
+      "start": "2008-10-02 00:21:00",
+      "end": "2008-10-17 06:07:00"
+    }
+  },
+  "test_prevalence": 0.06140350877192982,
+  "models": {
+    "logistic_C0.1": {
+      "n": 342,
+      "fails": 21,
+      "average_precision": 0.1018227741400983,
+      "roc_auc": 0.6623646343272511,
+      "unique_scores": 339,
+      "frozen_threshold": 0.825102620020801,
+      "threshold_caught": 0,
+      "threshold_missed": 21,
+      "threshold_reviewed": 7,
+      "threshold_false_alarms": 7,
+      "threshold_recall": 0.0,
+      "threshold_fpr": 0.021806853582554516,
+      "budgets": [
+        {
+          "budget": 0.05,
+          "reviewed": 18,
+          "review_fraction": 0.05263157894736842,
+          "caught": 0,
+          "missed": 21,
+          "reviewed_passes": 18,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 1.105263157894737,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.1,
+          "reviewed": 35,
+          "review_fraction": 0.1023391812865497,
+          "caught": 3,
+          "missed": 18,
+          "reviewed_passes": 32,
+          "recall": 0.14285714285714285,
+          "precision": 0.08571428571428572,
+          "random_expected_caught": 2.1491228070175437,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.2,
+          "reviewed": 69,
+          "review_fraction": 0.20175438596491227,
+          "caught": 8,
+          "missed": 13,
+          "reviewed_passes": 61,
+          "recall": 0.38095238095238093,
+          "precision": 0.11594202898550725,
+          "random_expected_caught": 4.2368421052631575,
+          "boundary_ties": 1
+        }
+      ]
+    },
+    "logistic_C1": {
+      "n": 342,
+      "fails": 21,
+      "average_precision": 0.0932665815048676,
+      "roc_auc": 0.6193443109330959,
+      "unique_scores": 339,
+      "frozen_threshold": 0.9296797105128367,
+      "threshold_caught": 0,
+      "threshold_missed": 21,
+      "threshold_reviewed": 4,
+      "threshold_false_alarms": 4,
+      "threshold_recall": 0.0,
+      "threshold_fpr": 0.012461059190031152,
+      "budgets": [
+        {
+          "budget": 0.05,
+          "reviewed": 18,
+          "review_fraction": 0.05263157894736842,
+          "caught": 2,
+          "missed": 19,
+          "reviewed_passes": 16,
+          "recall": 0.09523809523809523,
+          "precision": 0.1111111111111111,
+          "random_expected_caught": 1.105263157894737,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.1,
+          "reviewed": 35,
+          "review_fraction": 0.1023391812865497,
+          "caught": 3,
+          "missed": 18,
+          "reviewed_passes": 32,
+          "recall": 0.14285714285714285,
+          "precision": 0.08571428571428572,
+          "random_expected_caught": 2.1491228070175437,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.2,
+          "reviewed": 69,
+          "review_fraction": 0.20175438596491227,
+          "caught": 7,
+          "missed": 14,
+          "reviewed_passes": 62,
+          "recall": 0.3333333333333333,
+          "precision": 0.10144927536231885,
+          "random_expected_caught": 4.2368421052631575,
+          "boundary_ties": 1
+        }
+      ]
+    },
+    "missingness_logistic": {
+      "n": 342,
+      "fails": 21,
+      "average_precision": 0.08475320849290754,
+      "roc_auc": 0.4402907580477674,
+      "unique_scores": 56,
+      "frozen_threshold": 0.5929901712920492,
+      "threshold_caught": 1,
+      "threshold_missed": 20,
+      "threshold_reviewed": 12,
+      "threshold_false_alarms": 11,
+      "threshold_recall": 0.047619047619047616,
+      "threshold_fpr": 0.03426791277258567,
+      "budgets": [
+        {
+          "budget": 0.05,
+          "reviewed": 18,
+          "review_fraction": 0.05263157894736842,
+          "caught": 3,
+          "missed": 18,
+          "reviewed_passes": 15,
+          "recall": 0.14285714285714285,
+          "precision": 0.16666666666666666,
+          "random_expected_caught": 1.105263157894737,
+          "boundary_ties": 7
+        },
+        {
+          "budget": 0.1,
+          "reviewed": 35,
+          "review_fraction": 0.1023391812865497,
+          "caught": 3,
+          "missed": 18,
+          "reviewed_passes": 32,
+          "recall": 0.14285714285714285,
+          "precision": 0.08571428571428572,
+          "random_expected_caught": 2.1491228070175437,
+          "boundary_ties": 11
+        },
+        {
+          "budget": 0.2,
+          "reviewed": 69,
+          "review_fraction": 0.20175438596491227,
+          "caught": 3,
+          "missed": 18,
+          "reviewed_passes": 66,
+          "recall": 0.14285714285714285,
+          "precision": 0.043478260869565216,
+          "random_expected_caught": 4.2368421052631575,
+          "boundary_ties": 33
+        }
+      ]
+    },
+    "random_forest": {
+      "n": 342,
+      "fails": 21,
+      "average_precision": 0.08520549300041894,
+      "roc_auc": 0.540720961281709,
+      "unique_scores": 342,
+      "frozen_threshold": 0.16207489637663688,
+      "threshold_caught": 2,
+      "threshold_missed": 19,
+      "threshold_reviewed": 27,
+      "threshold_false_alarms": 25,
+      "threshold_recall": 0.09523809523809523,
+      "threshold_fpr": 0.0778816199376947,
+      "budgets": [
+        {
+          "budget": 0.05,
+          "reviewed": 18,
+          "review_fraction": 0.05263157894736842,
+          "caught": 2,
+          "missed": 19,
+          "reviewed_passes": 16,
+          "recall": 0.09523809523809523,
+          "precision": 0.1111111111111111,
+          "random_expected_caught": 1.105263157894737,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.1,
+          "reviewed": 35,
+          "review_fraction": 0.1023391812865497,
+          "caught": 3,
+          "missed": 18,
+          "reviewed_passes": 32,
+          "recall": 0.14285714285714285,
+          "precision": 0.08571428571428572,
+          "random_expected_caught": 2.1491228070175437,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.2,
+          "reviewed": 69,
+          "review_fraction": 0.20175438596491227,
+          "caught": 5,
+          "missed": 16,
+          "reviewed_passes": 64,
+          "recall": 0.23809523809523808,
+          "precision": 0.07246376811594203,
+          "random_expected_caught": 4.2368421052631575,
+          "boundary_ties": 1
+        }
+      ]
+    },
+    "isolation_forest": {
+      "n": 342,
+      "fails": 21,
+      "average_precision": 0.044177711799700196,
+      "roc_auc": 0.3287346091084409,
+      "unique_scores": 342,
+      "frozen_threshold": 0.4319251587627591,
+      "threshold_caught": 1,
+      "threshold_missed": 20,
+      "threshold_reviewed": 107,
+      "threshold_false_alarms": 106,
+      "threshold_recall": 0.047619047619047616,
+      "threshold_fpr": 0.3302180685358255,
+      "budgets": [
+        {
+          "budget": 0.05,
+          "reviewed": 18,
+          "review_fraction": 0.05263157894736842,
+          "caught": 0,
+          "missed": 21,
+          "reviewed_passes": 18,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 1.105263157894737,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.1,
+          "reviewed": 35,
+          "review_fraction": 0.1023391812865497,
+          "caught": 0,
+          "missed": 21,
+          "reviewed_passes": 35,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 2.1491228070175437,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.2,
+          "reviewed": 69,
+          "review_fraction": 0.20175438596491227,
+          "caught": 0,
+          "missed": 21,
+          "reviewed_passes": 69,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 4.2368421052631575,
+          "boundary_ties": 1
+        }
+      ]
+    }
+  },
+  "selected_conditional_day_bootstrap": {
+    "blocks": 16,
+    "valid_resamples": 1000,
+    "intervals_95pct": {
+      "average_precision": [
+        0.020674102188494806,
+        0.07886604786860243
+      ],
+      "threshold_recall": [
+        0.0,
+        0.13333333333333333
+      ],
+      "threshold_fpr": [
+        0.2250631313131313,
+        0.44755995538204124
+      ],
+      "recall_at_5pct": [
+        0.0,
+        0.0
+      ],
+      "recall_at_10pct": [
+        0.0,
+        0.0
+      ],
+      "recall_at_20pct": [
+        0.0,
+        0.10810810810810811
+      ]
+    }
+  },
+  "note": "Frozen validation choice, all predefined candidates reported. Retrospective quality screening, not demonstrated early warning or yield improvement.",
+  "validation_results": {
+    "logistic_C0.1": {
+      "n": 293,
+      "fails": 7,
+      "average_precision": 0.020575116491758354,
+      "roc_auc": 0.34565434565434566,
+      "unique_scores": 293,
+      "frozen_threshold": 0.825102620020801,
+      "threshold_caught": 0,
+      "threshold_missed": 7,
+      "threshold_reviewed": 14,
+      "threshold_false_alarms": 14,
+      "threshold_recall": 0.0,
+      "threshold_fpr": 0.04895104895104895,
+      "budgets": [
+        {
+          "budget": 0.05,
+          "reviewed": 15,
+          "review_fraction": 0.051194539249146756,
+          "caught": 0,
+          "missed": 7,
+          "reviewed_passes": 15,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 0.3583617747440273,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.1,
+          "reviewed": 30,
+          "review_fraction": 0.10238907849829351,
+          "caught": 0,
+          "missed": 7,
+          "reviewed_passes": 30,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 0.7167235494880546,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.2,
+          "reviewed": 59,
+          "review_fraction": 0.20136518771331058,
+          "caught": 1,
+          "missed": 6,
+          "reviewed_passes": 58,
+          "recall": 0.14285714285714285,
+          "precision": 0.01694915254237288,
+          "random_expected_caught": 1.4095563139931742,
+          "boundary_ties": 1
+        }
+      ]
+    },
+    "logistic_C1": {
+      "n": 293,
+      "fails": 7,
+      "average_precision": 0.01934005657977172,
+      "roc_auc": 0.31568431568431565,
+      "unique_scores": 293,
+      "frozen_threshold": 0.9296797105128367,
+      "threshold_caught": 0,
+      "threshold_missed": 7,
+      "threshold_reviewed": 14,
+      "threshold_false_alarms": 14,
+      "threshold_recall": 0.0,
+      "threshold_fpr": 0.04895104895104895,
+      "budgets": [
+        {
+          "budget": 0.05,
+          "reviewed": 15,
+          "review_fraction": 0.051194539249146756,
+          "caught": 0,
+          "missed": 7,
+          "reviewed_passes": 15,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 0.3583617747440273,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.1,
+          "reviewed": 30,
+          "review_fraction": 0.10238907849829351,
+          "caught": 0,
+          "missed": 7,
+          "reviewed_passes": 30,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 0.7167235494880546,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.2,
+          "reviewed": 59,
+          "review_fraction": 0.20136518771331058,
+          "caught": 1,
+          "missed": 6,
+          "reviewed_passes": 58,
+          "recall": 0.14285714285714285,
+          "precision": 0.01694915254237288,
+          "random_expected_caught": 1.4095563139931742,
+          "boundary_ties": 1
+        }
+      ]
+    },
+    "missingness_logistic": {
+      "n": 293,
+      "fails": 7,
+      "average_precision": 0.020364004527706356,
+      "roc_auc": 0.36838161838161837,
+      "unique_scores": 65,
+      "frozen_threshold": 0.5929901712920492,
+      "threshold_caught": 0,
+      "threshold_missed": 7,
+      "threshold_reviewed": 12,
+      "threshold_false_alarms": 12,
+      "threshold_recall": 0.0,
+      "threshold_fpr": 0.04195804195804196,
+      "budgets": [
+        {
+          "budget": 0.05,
+          "reviewed": 15,
+          "review_fraction": 0.051194539249146756,
+          "caught": 0,
+          "missed": 7,
+          "reviewed_passes": 15,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 0.3583617747440273,
+          "boundary_ties": 9
+        },
+        {
+          "budget": 0.1,
+          "reviewed": 30,
+          "review_fraction": 0.10238907849829351,
+          "caught": 0,
+          "missed": 7,
+          "reviewed_passes": 30,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 0.7167235494880546,
+          "boundary_ties": 8
+        },
+        {
+          "budget": 0.2,
+          "reviewed": 59,
+          "review_fraction": 0.20136518771331058,
+          "caught": 0,
+          "missed": 7,
+          "reviewed_passes": 59,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 1.4095563139931742,
+          "boundary_ties": 5
+        }
+      ]
+    },
+    "random_forest": {
+      "n": 293,
+      "fails": 7,
+      "average_precision": 0.0339842708389535,
+      "roc_auc": 0.5274725274725274,
+      "unique_scores": 293,
+      "frozen_threshold": 0.16207489637663688,
+      "threshold_caught": 0,
+      "threshold_missed": 7,
+      "threshold_reviewed": 14,
+      "threshold_false_alarms": 14,
+      "threshold_recall": 0.0,
+      "threshold_fpr": 0.04895104895104895,
+      "budgets": [
+        {
+          "budget": 0.05,
+          "reviewed": 15,
+          "review_fraction": 0.051194539249146756,
+          "caught": 0,
+          "missed": 7,
+          "reviewed_passes": 15,
+          "recall": 0.0,
+          "precision": 0.0,
+          "random_expected_caught": 0.3583617747440273,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.1,
+          "reviewed": 30,
+          "review_fraction": 0.10238907849829351,
+          "caught": 1,
+          "missed": 6,
+          "reviewed_passes": 29,
+          "recall": 0.14285714285714285,
+          "precision": 0.03333333333333333,
+          "random_expected_caught": 0.7167235494880546,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.2,
+          "reviewed": 59,
+          "review_fraction": 0.20136518771331058,
+          "caught": 2,
+          "missed": 5,
+          "reviewed_passes": 57,
+          "recall": 0.2857142857142857,
+          "precision": 0.03389830508474576,
+          "random_expected_caught": 1.4095563139931742,
+          "boundary_ties": 1
+        }
+      ]
+    },
+    "isolation_forest": {
+      "n": 293,
+      "fails": 7,
+      "average_precision": 0.11092009362488328,
+      "roc_auc": 0.6263736263736264,
+      "unique_scores": 293,
+      "frozen_threshold": 0.4319251587627591,
+      "threshold_caught": 2,
+      "threshold_missed": 5,
+      "threshold_reviewed": 16,
+      "threshold_false_alarms": 14,
+      "threshold_recall": 0.2857142857142857,
+      "threshold_fpr": 0.04895104895104895,
+      "budgets": [
+        {
+          "budget": 0.05,
+          "reviewed": 15,
+          "review_fraction": 0.051194539249146756,
+          "caught": 2,
+          "missed": 5,
+          "reviewed_passes": 13,
+          "recall": 0.2857142857142857,
+          "precision": 0.13333333333333333,
+          "random_expected_caught": 0.3583617747440273,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.1,
+          "reviewed": 30,
+          "review_fraction": 0.10238907849829351,
+          "caught": 2,
+          "missed": 5,
+          "reviewed_passes": 28,
+          "recall": 0.2857142857142857,
+          "precision": 0.06666666666666667,
+          "random_expected_caught": 0.7167235494880546,
+          "boundary_ties": 1
+        },
+        {
+          "budget": 0.2,
+          "reviewed": 59,
+          "review_fraction": 0.20136518771331058,
+          "caught": 3,
+          "missed": 4,
+          "reviewed_passes": 56,
+          "recall": 0.42857142857142855,
+          "precision": 0.05084745762711865,
+          "random_expected_caught": 1.4095563139931742,
+          "boundary_ties": 1
+        }
+      ]
+    }
+  },
+  "baseline_ap": 0.06140350877192982
+}

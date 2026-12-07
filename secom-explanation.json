@@ -1,0 +1,1114 @@
+{
+  "scope": "Post-hoc explanation of saved training-only development predictions. No refit, new threshold or final-test evaluation.",
+  "baseline": "logistic_all",
+  "candidate": "logistic_top20",
+  "budgets": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "ranking_rule": "Descending score, then ascending zero-based source_row for ties; ceil(budget * fold entities).",
+  "comparisons": [
+    {
+      "budget": 0.05,
+      "fold": 1,
+      "entities": 160,
+      "reviewed": 8,
+      "failures": 7,
+      "both_caught": 0,
+      "gained": 0,
+      "lost": 1,
+      "neither_caught": 6,
+      "baseline_caught": 1,
+      "candidate_caught": 0,
+      "baseline_passes_reviewed": 7,
+      "candidate_passes_reviewed": 8
+    },
+    {
+      "budget": 0.05,
+      "fold": 2,
+      "entities": 154,
+      "reviewed": 8,
+      "failures": 2,
+      "both_caught": 0,
+      "gained": 1,
+      "lost": 0,
+      "neither_caught": 1,
+      "baseline_caught": 0,
+      "candidate_caught": 1,
+      "baseline_passes_reviewed": 8,
+      "candidate_passes_reviewed": 7
+    },
+    {
+      "budget": 0.05,
+      "fold": 3,
+      "entities": 160,
+      "reviewed": 8,
+      "failures": 9,
+      "both_caught": 0,
+      "gained": 0,
+      "lost": 1,
+      "neither_caught": 8,
+      "baseline_caught": 1,
+      "candidate_caught": 0,
+      "baseline_passes_reviewed": 7,
+      "candidate_passes_reviewed": 8
+    },
+    {
+      "budget": 0.05,
+      "fold": "all",
+      "entities": 474,
+      "reviewed": 24,
+      "failures": 18,
+      "both_caught": 0,
+      "gained": 1,
+      "lost": 2,
+      "neither_caught": 15,
+      "baseline_caught": 2,
+      "candidate_caught": 1,
+      "baseline_passes_reviewed": 22,
+      "candidate_passes_reviewed": 23
+    },
+    {
+      "budget": 0.1,
+      "fold": 1,
+      "entities": 160,
+      "reviewed": 16,
+      "failures": 7,
+      "both_caught": 1,
+      "gained": 1,
+      "lost": 1,
+      "neither_caught": 4,
+      "baseline_caught": 2,
+      "candidate_caught": 2,
+      "baseline_passes_reviewed": 14,
+      "candidate_passes_reviewed": 14
+    },
+    {
+      "budget": 0.1,
+      "fold": 2,
+      "entities": 154,
+      "reviewed": 16,
+      "failures": 2,
+      "both_caught": 0,
+      "gained": 1,
+      "lost": 0,
+      "neither_caught": 1,
+      "baseline_caught": 0,
+      "candidate_caught": 1,
+      "baseline_passes_reviewed": 16,
+      "candidate_passes_reviewed": 15
+    },
+    {
+      "budget": 0.1,
+      "fold": 3,
+      "entities": 160,
+      "reviewed": 16,
+      "failures": 9,
+      "both_caught": 0,
+      "gained": 1,
+      "lost": 1,
+      "neither_caught": 7,
+      "baseline_caught": 1,
+      "candidate_caught": 1,
+      "baseline_passes_reviewed": 15,
+      "candidate_passes_reviewed": 15
+    },
+    {
+      "budget": 0.1,
+      "fold": "all",
+      "entities": 474,
+      "reviewed": 48,
+      "failures": 18,
+      "both_caught": 1,
+      "gained": 3,
+      "lost": 2,
+      "neither_caught": 12,
+      "baseline_caught": 3,
+      "candidate_caught": 4,
+      "baseline_passes_reviewed": 45,
+      "candidate_passes_reviewed": 44
+    },
+    {
+      "budget": 0.2,
+      "fold": 1,
+      "entities": 160,
+      "reviewed": 32,
+      "failures": 7,
+      "both_caught": 2,
+      "gained": 1,
+      "lost": 0,
+      "neither_caught": 4,
+      "baseline_caught": 2,
+      "candidate_caught": 3,
+      "baseline_passes_reviewed": 30,
+      "candidate_passes_reviewed": 29
+    },
+    {
+      "budget": 0.2,
+      "fold": 2,
+      "entities": 154,
+      "reviewed": 31,
+      "failures": 2,
+      "both_caught": 0,
+      "gained": 1,
+      "lost": 0,
+      "neither_caught": 1,
+      "baseline_caught": 0,
+      "candidate_caught": 1,
+      "baseline_passes_reviewed": 31,
+      "candidate_passes_reviewed": 30
+    },
+    {
+      "budget": 0.2,
+      "fold": 3,
+      "entities": 160,
+      "reviewed": 32,
+      "failures": 9,
+      "both_caught": 0,
+      "gained": 2,
+      "lost": 3,
+      "neither_caught": 4,
+      "baseline_caught": 3,
+      "candidate_caught": 2,
+      "baseline_passes_reviewed": 29,
+      "candidate_passes_reviewed": 30
+    },
+    {
+      "budget": 0.2,
+      "fold": "all",
+      "entities": 474,
+      "reviewed": 95,
+      "failures": 18,
+      "both_caught": 2,
+      "gained": 4,
+      "lost": 3,
+      "neither_caught": 9,
+      "baseline_caught": 5,
+      "candidate_caught": 6,
+      "baseline_passes_reviewed": 90,
+      "candidate_passes_reviewed": 89
+    }
+  ],
+  "failures": [
+    {
+      "budget": 0.05,
+      "fold": 1,
+      "source_row": 576,
+      "timestamp": "2008-08-30 09:45:00",
+      "baseline_rank": 7,
+      "candidate_rank": 28,
+      "review_cutoff": 8,
+      "outcome": "lost"
+    },
+    {
+      "budget": 0.05,
+      "fold": 1,
+      "source_row": 518,
+      "timestamp": "2008-08-29 06:45:00",
+      "baseline_rank": 11,
+      "candidate_rank": 15,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 1,
+      "source_row": 601,
+      "timestamp": "2008-08-31 04:46:00",
+      "baseline_rank": 42,
+      "candidate_rank": 104,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 1,
+      "source_row": 583,
+      "timestamp": "2008-08-30 14:10:00",
+      "baseline_rank": 63,
+      "candidate_rank": 87,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 1,
+      "source_row": 495,
+      "timestamp": "2008-08-28 20:39:00",
+      "baseline_rank": 88,
+      "candidate_rank": 45,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 1,
+      "source_row": 508,
+      "timestamp": "2008-08-29 04:55:00",
+      "baseline_rank": 144,
+      "candidate_rank": 11,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 1,
+      "source_row": 605,
+      "timestamp": "2008-08-31 10:59:00",
+      "baseline_rank": 150,
+      "candidate_rank": 84,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 2,
+      "source_row": 634,
+      "timestamp": "2008-09-01 19:54:00",
+      "baseline_rank": 37,
+      "candidate_rank": 1,
+      "review_cutoff": 8,
+      "outcome": "gained"
+    },
+    {
+      "budget": 0.05,
+      "fold": 2,
+      "source_row": 709,
+      "timestamp": "2008-09-03 01:15:00",
+      "baseline_rank": 107,
+      "candidate_rank": 110,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 3,
+      "source_row": 871,
+      "timestamp": "2008-09-17 04:23:00",
+      "baseline_rank": 7,
+      "candidate_rank": 57,
+      "review_cutoff": 8,
+      "outcome": "lost"
+    },
+    {
+      "budget": 0.05,
+      "fold": 3,
+      "source_row": 826,
+      "timestamp": "2008-09-13 11:56:00",
+      "baseline_rank": 29,
+      "candidate_rank": 109,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 3,
+      "source_row": 795,
+      "timestamp": "2008-09-11 22:07:00",
+      "baseline_rank": 32,
+      "candidate_rank": 88,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 3,
+      "source_row": 831,
+      "timestamp": "2008-09-13 20:06:00",
+      "baseline_rank": 74,
+      "candidate_rank": 125,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 3,
+      "source_row": 797,
+      "timestamp": "2008-09-11 23:48:00",
+      "baseline_rank": 86,
+      "candidate_rank": 39,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 3,
+      "source_row": 914,
+      "timestamp": "2008-09-19 16:58:00",
+      "baseline_rank": 107,
+      "candidate_rank": 38,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 3,
+      "source_row": 924,
+      "timestamp": "2008-09-19 20:19:00",
+      "baseline_rank": 116,
+      "candidate_rank": 18,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 3,
+      "source_row": 929,
+      "timestamp": "2008-09-19 21:59:00",
+      "baseline_rank": 136,
+      "candidate_rank": 36,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.05,
+      "fold": 3,
+      "source_row": 926,
+      "timestamp": "2008-09-19 21:09:00",
+      "baseline_rank": 140,
+      "candidate_rank": 16,
+      "review_cutoff": 8,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 1,
+      "source_row": 576,
+      "timestamp": "2008-08-30 09:45:00",
+      "baseline_rank": 7,
+      "candidate_rank": 28,
+      "review_cutoff": 16,
+      "outcome": "lost"
+    },
+    {
+      "budget": 0.1,
+      "fold": 1,
+      "source_row": 518,
+      "timestamp": "2008-08-29 06:45:00",
+      "baseline_rank": 11,
+      "candidate_rank": 15,
+      "review_cutoff": 16,
+      "outcome": "both_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 1,
+      "source_row": 601,
+      "timestamp": "2008-08-31 04:46:00",
+      "baseline_rank": 42,
+      "candidate_rank": 104,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 1,
+      "source_row": 583,
+      "timestamp": "2008-08-30 14:10:00",
+      "baseline_rank": 63,
+      "candidate_rank": 87,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 1,
+      "source_row": 495,
+      "timestamp": "2008-08-28 20:39:00",
+      "baseline_rank": 88,
+      "candidate_rank": 45,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 1,
+      "source_row": 508,
+      "timestamp": "2008-08-29 04:55:00",
+      "baseline_rank": 144,
+      "candidate_rank": 11,
+      "review_cutoff": 16,
+      "outcome": "gained"
+    },
+    {
+      "budget": 0.1,
+      "fold": 1,
+      "source_row": 605,
+      "timestamp": "2008-08-31 10:59:00",
+      "baseline_rank": 150,
+      "candidate_rank": 84,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 2,
+      "source_row": 634,
+      "timestamp": "2008-09-01 19:54:00",
+      "baseline_rank": 37,
+      "candidate_rank": 1,
+      "review_cutoff": 16,
+      "outcome": "gained"
+    },
+    {
+      "budget": 0.1,
+      "fold": 2,
+      "source_row": 709,
+      "timestamp": "2008-09-03 01:15:00",
+      "baseline_rank": 107,
+      "candidate_rank": 110,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 3,
+      "source_row": 871,
+      "timestamp": "2008-09-17 04:23:00",
+      "baseline_rank": 7,
+      "candidate_rank": 57,
+      "review_cutoff": 16,
+      "outcome": "lost"
+    },
+    {
+      "budget": 0.1,
+      "fold": 3,
+      "source_row": 826,
+      "timestamp": "2008-09-13 11:56:00",
+      "baseline_rank": 29,
+      "candidate_rank": 109,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 3,
+      "source_row": 795,
+      "timestamp": "2008-09-11 22:07:00",
+      "baseline_rank": 32,
+      "candidate_rank": 88,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 3,
+      "source_row": 831,
+      "timestamp": "2008-09-13 20:06:00",
+      "baseline_rank": 74,
+      "candidate_rank": 125,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 3,
+      "source_row": 797,
+      "timestamp": "2008-09-11 23:48:00",
+      "baseline_rank": 86,
+      "candidate_rank": 39,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 3,
+      "source_row": 914,
+      "timestamp": "2008-09-19 16:58:00",
+      "baseline_rank": 107,
+      "candidate_rank": 38,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 3,
+      "source_row": 924,
+      "timestamp": "2008-09-19 20:19:00",
+      "baseline_rank": 116,
+      "candidate_rank": 18,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 3,
+      "source_row": 929,
+      "timestamp": "2008-09-19 21:59:00",
+      "baseline_rank": 136,
+      "candidate_rank": 36,
+      "review_cutoff": 16,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.1,
+      "fold": 3,
+      "source_row": 926,
+      "timestamp": "2008-09-19 21:09:00",
+      "baseline_rank": 140,
+      "candidate_rank": 16,
+      "review_cutoff": 16,
+      "outcome": "gained"
+    },
+    {
+      "budget": 0.2,
+      "fold": 1,
+      "source_row": 576,
+      "timestamp": "2008-08-30 09:45:00",
+      "baseline_rank": 7,
+      "candidate_rank": 28,
+      "review_cutoff": 32,
+      "outcome": "both_caught"
+    },
+    {
+      "budget": 0.2,
+      "fold": 1,
+      "source_row": 518,
+      "timestamp": "2008-08-29 06:45:00",
+      "baseline_rank": 11,
+      "candidate_rank": 15,
+      "review_cutoff": 32,
+      "outcome": "both_caught"
+    },
+    {
+      "budget": 0.2,
+      "fold": 1,
+      "source_row": 601,
+      "timestamp": "2008-08-31 04:46:00",
+      "baseline_rank": 42,
+      "candidate_rank": 104,
+      "review_cutoff": 32,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.2,
+      "fold": 1,
+      "source_row": 583,
+      "timestamp": "2008-08-30 14:10:00",
+      "baseline_rank": 63,
+      "candidate_rank": 87,
+      "review_cutoff": 32,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.2,
+      "fold": 1,
+      "source_row": 495,
+      "timestamp": "2008-08-28 20:39:00",
+      "baseline_rank": 88,
+      "candidate_rank": 45,
+      "review_cutoff": 32,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.2,
+      "fold": 1,
+      "source_row": 508,
+      "timestamp": "2008-08-29 04:55:00",
+      "baseline_rank": 144,
+      "candidate_rank": 11,
+      "review_cutoff": 32,
+      "outcome": "gained"
+    },
+    {
+      "budget": 0.2,
+      "fold": 1,
+      "source_row": 605,
+      "timestamp": "2008-08-31 10:59:00",
+      "baseline_rank": 150,
+      "candidate_rank": 84,
+      "review_cutoff": 32,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.2,
+      "fold": 2,
+      "source_row": 634,
+      "timestamp": "2008-09-01 19:54:00",
+      "baseline_rank": 37,
+      "candidate_rank": 1,
+      "review_cutoff": 31,
+      "outcome": "gained"
+    },
+    {
+      "budget": 0.2,
+      "fold": 2,
+      "source_row": 709,
+      "timestamp": "2008-09-03 01:15:00",
+      "baseline_rank": 107,
+      "candidate_rank": 110,
+      "review_cutoff": 31,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.2,
+      "fold": 3,
+      "source_row": 871,
+      "timestamp": "2008-09-17 04:23:00",
+      "baseline_rank": 7,
+      "candidate_rank": 57,
+      "review_cutoff": 32,
+      "outcome": "lost"
+    },
+    {
+      "budget": 0.2,
+      "fold": 3,
+      "source_row": 826,
+      "timestamp": "2008-09-13 11:56:00",
+      "baseline_rank": 29,
+      "candidate_rank": 109,
+      "review_cutoff": 32,
+      "outcome": "lost"
+    },
+    {
+      "budget": 0.2,
+      "fold": 3,
+      "source_row": 795,
+      "timestamp": "2008-09-11 22:07:00",
+      "baseline_rank": 32,
+      "candidate_rank": 88,
+      "review_cutoff": 32,
+      "outcome": "lost"
+    },
+    {
+      "budget": 0.2,
+      "fold": 3,
+      "source_row": 831,
+      "timestamp": "2008-09-13 20:06:00",
+      "baseline_rank": 74,
+      "candidate_rank": 125,
+      "review_cutoff": 32,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.2,
+      "fold": 3,
+      "source_row": 797,
+      "timestamp": "2008-09-11 23:48:00",
+      "baseline_rank": 86,
+      "candidate_rank": 39,
+      "review_cutoff": 32,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.2,
+      "fold": 3,
+      "source_row": 914,
+      "timestamp": "2008-09-19 16:58:00",
+      "baseline_rank": 107,
+      "candidate_rank": 38,
+      "review_cutoff": 32,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.2,
+      "fold": 3,
+      "source_row": 924,
+      "timestamp": "2008-09-19 20:19:00",
+      "baseline_rank": 116,
+      "candidate_rank": 18,
+      "review_cutoff": 32,
+      "outcome": "gained"
+    },
+    {
+      "budget": 0.2,
+      "fold": 3,
+      "source_row": 929,
+      "timestamp": "2008-09-19 21:59:00",
+      "baseline_rank": 136,
+      "candidate_rank": 36,
+      "review_cutoff": 32,
+      "outcome": "neither_caught"
+    },
+    {
+      "budget": 0.2,
+      "fold": 3,
+      "source_row": 926,
+      "timestamp": "2008-09-19 21:09:00",
+      "baseline_rank": 140,
+      "candidate_rank": 16,
+      "review_cutoff": 32,
+      "outcome": "gained"
+    }
+  ],
+  "features": {
+    "index_base": 0,
+    "selected_per_fold": 20,
+    "union_count": 38,
+    "shared_columns": [
+      0,
+      21,
+      22,
+      126,
+      430,
+      431,
+      434
+    ],
+    "rows": [
+      {
+        "column": 0,
+        "folds": [
+          1,
+          2,
+          3
+        ],
+        "count": 3
+      },
+      {
+        "column": 21,
+        "folds": [
+          1,
+          2,
+          3
+        ],
+        "count": 3
+      },
+      {
+        "column": 22,
+        "folds": [
+          1,
+          2,
+          3
+        ],
+        "count": 3
+      },
+      {
+        "column": 126,
+        "folds": [
+          1,
+          2,
+          3
+        ],
+        "count": 3
+      },
+      {
+        "column": 430,
+        "folds": [
+          1,
+          2,
+          3
+        ],
+        "count": 3
+      },
+      {
+        "column": 431,
+        "folds": [
+          1,
+          2,
+          3
+        ],
+        "count": 3
+      },
+      {
+        "column": 434,
+        "folds": [
+          1,
+          2,
+          3
+        ],
+        "count": 3
+      },
+      {
+        "column": 64,
+        "folds": [
+          2,
+          3
+        ],
+        "count": 2
+      },
+      {
+        "column": 90,
+        "folds": [
+          1,
+          2
+        ],
+        "count": 2
+      },
+      {
+        "column": 114,
+        "folds": [
+          1,
+          2
+        ],
+        "count": 2
+      },
+      {
+        "column": 122,
+        "folds": [
+          1,
+          3
+        ],
+        "count": 2
+      },
+      {
+        "column": 249,
+        "folds": [
+          1,
+          2
+        ],
+        "count": 2
+      },
+      {
+        "column": 387,
+        "folds": [
+          1,
+          2
+        ],
+        "count": 2
+      },
+      {
+        "column": 435,
+        "folds": [
+          2,
+          3
+        ],
+        "count": 2
+      },
+      {
+        "column": 436,
+        "folds": [
+          2,
+          3
+        ],
+        "count": 2
+      },
+      {
+        "column": 31,
+        "folds": [
+          3
+        ],
+        "count": 1
+      },
+      {
+        "column": 33,
+        "folds": [
+          2
+        ],
+        "count": 1
+      },
+      {
+        "column": 37,
+        "folds": [
+          1
+        ],
+        "count": 1
+      },
+      {
+        "column": 59,
+        "folds": [
+          3
+        ],
+        "count": 1
+      },
+      {
+        "column": 65,
+        "folds": [
+          2
+        ],
+        "count": 1
+      },
+      {
+        "column": 76,
+        "folds": [
+          1
+        ],
+        "count": 1
+      },
+      {
+        "column": 115,
+        "folds": [
+          1
+        ],
+        "count": 1
+      },
+      {
+        "column": 125,
+        "folds": [
+          3
+        ],
+        "count": 1
+      },
+      {
+        "column": 128,
+        "folds": [
+          3
+        ],
+        "count": 1
+      },
+      {
+        "column": 130,
+        "folds": [
+          1
+        ],
+        "count": 1
+      },
+      {
+        "column": 166,
+        "folds": [
+          3
+        ],
+        "count": 1
+      },
+      {
+        "column": 167,
+        "folds": [
+          3
+        ],
+        "count": 1
+      },
+      {
+        "column": 169,
+        "folds": [
+          2
+        ],
+        "count": 1
+      },
+      {
+        "column": 181,
+        "folds": [
+          2
+        ],
+        "count": 1
+      },
+      {
+        "column": 248,
+        "folds": [
+          1
+        ],
+        "count": 1
+      },
+      {
+        "column": 301,
+        "folds": [
+          3
+        ],
+        "count": 1
+      },
+      {
+        "column": 302,
+        "folds": [
+          3
+        ],
+        "count": 1
+      },
+      {
+        "column": 386,
+        "folds": [
+          1
+        ],
+        "count": 1
+      },
+      {
+        "column": 437,
+        "folds": [
+          3
+        ],
+        "count": 1
+      },
+      {
+        "column": 440,
+        "folds": [
+          2
+        ],
+        "count": 1
+      },
+      {
+        "column": 453,
+        "folds": [
+          2
+        ],
+        "count": 1
+      },
+      {
+        "column": 520,
+        "folds": [
+          1
+        ],
+        "count": 1
+      },
+      {
+        "column": 521,
+        "folds": [
+          1
+        ],
+        "count": 1
+      }
+    ],
+    "pairwise_jaccard": [
+      {
+        "fold_a": 1,
+        "fold_b": 2,
+        "intersection": 11,
+        "union": 29,
+        "value": 0.3793103448275862
+      },
+      {
+        "fold_a": 1,
+        "fold_b": 3,
+        "intersection": 8,
+        "union": 32,
+        "value": 0.25
+      },
+      {
+        "fold_a": 2,
+        "fold_b": 3,
+        "intersection": 10,
+        "union": 30,
+        "value": 0.3333333333333333
+      }
+    ]
+  },
+  "ap_context": [
+    {
+      "excluded_fold": null,
+      "retained_folds": [
+        1,
+        2,
+        3
+      ],
+      "baseline_mean_ap": 0.0607615305689601,
+      "candidate_mean_ap": 0.22942687219911187,
+      "difference": 0.16866534163015176
+    },
+    {
+      "excluded_fold": 1,
+      "retained_folds": [
+        2,
+        3
+      ],
+      "baseline_mean_ap": 0.04794604765719196,
+      "candidate_mean_ap": 0.300135223345307,
+      "difference": 0.25218917568811505
+    },
+    {
+      "excluded_fold": 2,
+      "retained_folds": [
+        1,
+        3
+      ],
+      "baseline_mean_ap": 0.07971264190042171,
+      "candidate_mean_ap": 0.0895948537532133,
+      "difference": 0.00988221185279159
+    },
+    {
+      "excluded_fold": 3,
+      "retained_folds": [
+        1,
+        2
+      ],
+      "baseline_mean_ap": 0.05462590214926663,
+      "candidate_mean_ap": 0.2985505394988153,
+      "difference": 0.2439246373495487
+    }
+  ],
+  "input_hashes": {
+    "development/summary.json": "ca704c601be7c0e9d0b02f58f7afa74ec57fe57b7060972d8373beade055fffd",
+    "development/predictions.csv": "57ee34c73375998d5c1f95dcd348c9529a30cb51bef189f1d3cf59290ccc8f93",
+    "development/selected_features.json": "32f5626a7d151d6fd1c577eecd10fb679a876791a8a283c157c29aec4ab41ee0",
+    "development/fold_manifest.csv": "fe4696a1b81527a51e7b5755cf47ed79cbfe2d315f2a9b393cb68a7d1fef4984",
+    "results/test_results.json": "d0e4e6b6eae67dfbbe16b802cf4686d7a08ee7eee2ed8e7f45a0561461e516b2",
+    "results/test_predictions.csv": "075f51bde2f400fbac16382ad0f738513b96c3bec26708751be7aa4567e992b5",
+    "explain_development.py": "6fa260726f7b861a2372f85a1c5f45e6afe7af5b450707f90b97f33ddab88aae"
+  }
+}

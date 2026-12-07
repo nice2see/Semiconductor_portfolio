@@ -1,0 +1,15 @@
+{
+  "baseline_source_commit": "1238a95f231eec17bd480ca73d36f8b02b840592",
+  "sha256": {
+    "aspen_base_flowsheet.jpg": "ab7f89f368e9a5b5887eba05bb803b23458f50e0aa2a909aadcb84c150373f99",
+    "benzene_report_cases.csv": "f6c756e5d0f8e7e6c6086b8b14fb51e5f53bb0c695d7b23cf2f9cb51304b5a18",
+    "correlated_noise_by_family.csv": "0373ebe1ba537c0c046ae2989260418c24ce398263de05cf85148b95a6123b3d",
+    "correlated_noise_summary.csv": "c746ae376205d4443bd0254a1acb8734af2eb579326b4268660159faa660a483",
+    "external_calibration_run_metrics.csv": "cfd686185d56271c08270ec34043b09a82d8970e554ac0c47440e6a29856e717",
+    "external_calibration_summary.csv": "0461977e8eed363a55a34d36e6555ab601769c7a5a7c108a9e995a1f51fcb41f",
+    "external_guard_summary.csv": "e74701c7e98b6783e08e5cf7c46e930d694e84f0196b1c434168959bc0bb8e68",
+    "phantom_validation.png": "8e350369b51cb8498a837c0b72f2a041c3450250a5a7e3b06240a64ad92ea13f",
+    "reconstruction_summary.json": "062b0c175bb888b9a36c8b80e0041dfccf3ec03a0e72ae4a5b7705e9a8c6c154",
+    "diagnostic_sensitivity.csv": "6d055cd0a5b7d839da40d8c838e56d09e6fabcf5c2b2754156009e2bfcf081bc"
+  }
+}

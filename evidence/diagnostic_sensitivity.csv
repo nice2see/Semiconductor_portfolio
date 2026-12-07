@@ -1,0 +1,6 @@
+scenario,path_m,numerator_response_multiplier,Te_median_eV,valid_pixels,reference_pixels,shared_valid_pixels,median_abs_Te_change_on_shared
+baseline,0.45,1.0,2.1760810710504823,412,14,412,0.0
+path_half,0.225,1.0,2.6111030770094654,410,14,410,0.43642340680269953
+path_double,0.9,1.0,1.8713256253189452,412,14,412,0.3047554457315368
+ratio_gain_minus5pct,0.45,0.95,2.221241074214024,352,9,352,0.012538238738578178
+ratio_gain_plus5pct,0.45,1.05,2.143685946675614,451,16,412,0.011706121489182597
